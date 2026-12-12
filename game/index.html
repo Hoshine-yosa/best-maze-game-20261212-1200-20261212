@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERTHREAD — a lantern maze</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <main id="stage">
+    <canvas id="game" aria-label="Emberthread maze game canvas"></canvas>
+    <div id="toast" aria-live="polite"></div>
+
+    <section id="screen-title" class="screen">
+      <div class="card">
+        <p class="eyebrow">A LANTERN MAZE IN SIX GALLERIES</p>
+        <h1>EMBER<span>THREAD</span></h1>
+        <p class="lede">Carry the lantern through the sunken galleries. Your glowing
+          thread remembers every corridor, the map inks in as you walk, and your
+          oil burns whether you wander or not. Find the brass key, open the gate,
+          reach the teal door — before the dark drinks the light.</p>
+        <div class="howto">
+          <div><kbd>W A S D</kbd> / <kbd>←↑↓→</kbd><span>move</span></div>
+          <div><kbd>Shift</kbd><span>dash</span></div>
+          <div><kbd>C</kbd><span>compass: point to the goal</span></div>
+          <div><kbd>F</kbd><span>flare: light + map reveal</span></div>
+          <div><kbd>Click</kbd><span>walk to a corridor</span></div>
+          <div><kbd>P</kbd><span>pause</span></div>
+        </div>
+        <button id="btn-start" class="primary">Light the lantern — Level 1</button>
+        <div id="level-buttons" aria-label="Choose a level"></div>
+        <p class="fineprint">Embers in dead ends refill oil. Wrong turns cost oil, steps and score.
+          The Warden costs more.</p>
+      </div>
+    </section>
+
+    <section id="screen-pause" class="screen hidden">
+      <div class="card small">
+        <h2>Paused</h2>
+        <p class="lede">The lantern waits. So does the Warden.</p>
+        <button id="btn-resume" class="primary">Keep walking</button>
+        <button id="btn-pause-restart" class="ghost">Restart this gallery</button>
+      </div>
+    </section>
+
+    <section id="screen-win" class="screen hidden">
+      <div class="card small">
+        <p class="eyebrow">THE TEAL DOOR OPENS</p>
+        <h2 id="win-title">Gallery cleared</h2>
+        <div id="win-stats" class="stats"></div>
+        <button id="btn-next" class="primary">Descend to the next gallery</button>
+        <button id="btn-replay" class="ghost">Replay for a better time</button>
+      </div>
+    </section>
+
+    <section id="screen-over" class="screen hidden">
+      <div class="card small">
+        <p class="eyebrow danger">THE LANTERN DIES</p>
+        <h2>Out of oil</h2>
+        <div id="over-stats" class="stats"></div>
+        <p class="lede">Dead ends hide embers. The thread always leads home.</p>
+        <button id="btn-retry" class="primary">Relight and retry</button>
+      </div>
+    </section>
+  </main>
+
+  <aside id="panel">
+    <header>
+      <div id="brand">EMBER<span>THREAD</span></div>
+      <div id="hud-level">LEVEL 1</div>
+    </header>
+    <div id="hud-name">First Gallery</div>
+    <div id="objective">Reach the teal door.</div>
+
+    <div id="timer-row">
+      <div>
+        <label>TIME</label>
+        <div id="hud-time">0:00.0</div>
+      </div>
+      <div>
+        <label>PAR</label>
+        <div id="hud-par">0:45</div>
+      </div>
+      <div>
+        <label>BEST</label>
+        <div id="hud-best">—</div>
+      </div>
+    </div>
+
+    <div id="count-row">
+      <div><label>STEPS</label><div id="hud-steps">0</div></div>
+      <div><label>SCORE</label><div id="hud-score">0</div></div>
+      <div><label>EMBERS</label><div id="hud-embers">0/5</div></div>
+      <div><label>KEY</label><div id="hud-key">—</div></div>
+    </div>
+
+    <div id="oil-row">
+      <label>LANTERN OIL</label>
+      <div id="oil-bar"><div id="oil-fill"></div></div>
+      <div id="oil-text">100</div>
+    </div>
+
+    <label class="map-label">MAP — INKED AS YOU WALK</label>
+    <canvas id="minimap" width="664" height="420"></canvas>
+
+    <div id="tools">
+      <button id="btn-compass" class="tool">🧭 Compass <kbd>C</kbd><b id="compass-count">×3</b></button>
+      <button id="btn-flare" class="tool">✦ Flare <kbd>F</kbd><b id="flare-count">×2</b></button>
+      <div id="dash-box">
+        <label>DASH <kbd>Shift</kbd></label>
+        <div id="dash-bar"><div id="dash-fill"></div></div>
+      </div>
+    </div>
+
+    <div id="panel-buttons">
+      <button id="btn-pause" class="ghost">Pause <kbd>P</kbd></button>
+      <button id="btn-mute" class="ghost">Sound <kbd>M</kbd></button>
+      <button id="btn-restart" class="ghost">Restart <kbd>R</kbd></button>
+    </div>
+    <p id="controls-note">WASD / arrows move · click a corridor to walk there · embers refill oil</p>
+  </aside>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
