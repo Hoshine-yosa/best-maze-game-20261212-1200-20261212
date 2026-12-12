@@ -1,8 +1,8 @@
 # EMBERTHREAD — a lantern maze
 
-[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![rank](https://make.fun/badge/best-maze-game-20261212-1200/Hoshine-yosa/best-maze-game-20261212-20261212/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![reward](https://make.fun/badge/best-maze-game-20261212-1200/Hoshine-yosa/best-maze-game-20261212-20261212/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![make.fun](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/Hoshine-yosa/best-maze-game-20261212-20261212/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/Hoshine-yosa/best-maze-game-20261212-20261212/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
 
 Carry a lantern through six sunken galleries. Your glowing **thread**
 remembers every corridor you walk, the **map inks in as you go**, and your
